@@ -8,3 +8,5 @@ pada p9, saya melakukan:
 6. Membuat echo bersihkan
 7. mematikann session dan menggantinya dengan form data
 8. mengubah php if menjadi ada tambahan dan mengubah html special char menjadi bersihkan
+9. mwenambahkan string di fungsi
+10. setelah diuji , bekerja dengan baik
