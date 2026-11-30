@@ -2,6 +2,10 @@
 require_once("fungsi.php");
 require_once("koneksi.php"); # P11
 // P11: Mengambil data kontak dari basis data menggunakan operasi READ.
+/** @var mysqli $koneksi */
+if (!isset($koneksi)) {
+	die("Koneksi basis data belum tersedia.");
+}
 $sql = "SELECT * FROM tbl_kontak_2611500036";
 $hasil = mysqli_query($koneksi, $sql);
 // P11: Memeriksa keberhasilan kueri SELECT.
