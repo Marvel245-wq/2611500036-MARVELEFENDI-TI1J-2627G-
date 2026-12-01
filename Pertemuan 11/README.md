@@ -9,4 +9,5 @@
 7. setelah koneksi basis data berhasil berkasnya dihapus
 8. mengetes apakah gagal jika database nya diubah
 9. menentukan kueri kontak SELECT Data Kontak
-10. Memperbaiki
+10. Memperbaiki kesalahan coding
+11. membuat data terakhirnya
