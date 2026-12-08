@@ -34,6 +34,25 @@ function ambilTeks(string $kunci): string
 	$nilai = $_POST[$kunci] ?? "";
 	return is_scalar($nilai) ? trim((string) $nilai) : "";
 }
+$pesanEdit = "";
+$dataEdit = null;
+if (isset($_GET["id"])) {
+	// Memastikan parameter ID berupa teks.
+	$idInput = is_string($_GET["id"]) ? trim($_GET["id"]) : "";
+
+	// Memvalidasi ID sebagai bilangan bulat positif.
+	$idValid = filter_var(
+		$idInput,
+		FILTER_VALIDATE_INT,
+		["options" => ["min_range" => 1]]
+	);
+	if ($idValid === false) {
+		$pesanEdit = "ID data tidak valid.";
+	} else {
+		// Proses pengambilan satu record berdasarkan ID.
+	}
+}
+
 
 // P7: Memproses data formulir dan menyimpannya ke dalam session.
 // P12: Mengambil dan memvalidasi data formulir.
@@ -408,6 +427,10 @@ switch ($programStudi) {
 				<button type="reset">Batal</button>
 				<p class="form-feedback" data-form-feedback aria-live="polite"></p>
 			</form>
+
+			<?php if (isset($_GET["id"])): ?>
+				<p><?= bersihkan($pesanEdit); ?></p>
+			<?php endif; ?>
 
 			<article id="hasilKontak" class="submission-result" aria-live="polite">
 				<h3>Data Kontak dari Basis Data</h3>
