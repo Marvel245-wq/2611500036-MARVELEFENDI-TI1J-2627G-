@@ -414,6 +414,8 @@ switch ($programStudi) {
 				<?php if (count($dataKontak) > 0): ?>
 					<?php foreach ($dataKontak as $data): ?>
 						<section>
+							<p><a href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a></p>
+
 							<p><strong>ID:</strong> <?= bersihkan($data["id"]) ?></p>
 							<p><strong>Nama:</strong> <?= bersihkan($data["nama"]) ?></p>
 							<p><strong>Email:</strong> <?= bersihkan($data["email"]) ?></p>
